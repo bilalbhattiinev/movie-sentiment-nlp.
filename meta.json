@@ -1,0 +1,10 @@
+{
+  "best_model": "Linear SVM",
+  "labels": {
+    "0": "Negative",
+    "1": "Somewhat Negative",
+    "2": "Neutral",
+    "3": "Somewhat Positive",
+    "4": "Positive"
+  }
+}
