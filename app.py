@@ -22,9 +22,9 @@ def clean_text(text):
 
 @st.cache_resource
 def load():
-    return (joblib.load("models/best_model.pkl"),
-            joblib.load("models/tfidf_vectorizer.pkl"),
-            json.load(open("models/meta.json")))
+    return (joblib.load("best_model.pkl"),
+            joblib.load("tfidf_vectorizer.pkl"),
+            json.load(open("meta.json")))
 
 model, vec, meta = load()
 
